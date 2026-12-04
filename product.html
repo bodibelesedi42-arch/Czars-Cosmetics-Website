@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read available product information from the C'zars Cosmetics collection. Confirm final details with the brand.">
+  <meta name="robots" content="noindex, follow">
+  <title>Product Details | C'zars Cosmetics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar"><p>Everyday skincare, thoughtfully brought together</p><a href="shop.html">Explore the collection <span aria-hidden="true">↗</span></a></div>
+  <div id="czHeaderMount"></div>
+  <main id="czProductPage">
+    <nav class="page-shell page-breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html">Home</a><span aria-hidden="true"> / </span>
+      <a href="shop.html">Shop</a><span aria-hidden="true"> / </span>
+      <span id="czBreadcrumbProduct">Product</span>
+    </nav>
+
+    <section class="page-section page-product-section">
+      <div class="page-shell">
+        <div class="page-product-detail" id="pageProductDetail">
+          <div class="page-product-gallery">
+            <img id="czDetailMainImage" src="assets/images/product-collection.jpg" alt="" fetchpriority="high">
+          </div>
+          <div class="page-product-info">
+            <span class="page-tag" id="czDetailCategory"></span>
+            <h1 id="czDetailName">Loading product...</h1>
+            <p class="page-product-description" id="czDetailDescription">Please wait while product information loads.</p>
+            <p class="page-product-price" id="czDetailPrice">Price confirmed on enquiry</p>
+            <p class="page-product-availability" id="czDetailAvailability">Availability confirmed on enquiry.</p>
+            <hr class="page-product-divider">
+            <div class="page-product-actions">
+              <div class="page-quantity-control">
+                <button type="button" id="czQuantityMinus" aria-label="Decrease quantity">−</button>
+                <label class="visually-hidden" for="czDetailQuantity">Quantity</label>
+                <input type="number" id="czDetailQuantity" min="1" max="99" value="1" inputmode="numeric">
+                <button type="button" id="czQuantityPlus" aria-label="Increase quantity">+</button>
+              </div>
+              <button type="button" class="button button-dark" id="czDetailAddToCart">Add to enquiry bag</button>
+            </div>
+            <p class="page-status" id="czDetailStatus" role="status" aria-live="polite"></p>
+            <a id="czDetailWhatsApp" class="button button-outline page-detail-whatsapp" href="https://wa.me/447577967600" target="_blank" rel="noopener noreferrer">Enquire about this product on WhatsApp <span aria-hidden="true">↗</span></a>
+            <div class="page-product-trust">
+              <span>Product information</span>
+              <span>Customer assistance</span>
+              <span>Enquiry only</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section page-section--cream">
+      <div class="page-shell">
+        <div class="page-section-heading">
+          <p class="eyebrow">KNOW YOUR PRODUCT</p>
+          <h2>Product information</h2>
+          <p>Review the available portfolio details and check the approved product packaging for final information.</p>
+        </div>
+        <div class="page-product-information-grid">
+          <article class="page-product-info-card">
+            <h3>Ingredient information</h3>
+            <p id="czDetailIngredients">Refer to the product packaging for the complete ingredient list.</p>
+          </article>
+          <article class="page-product-info-card">
+            <h3>Description &amp; portfolio details</h3>
+            <p id="czDetailBenefits">See the product description above for the available product information.</p>
+          </article>
+          <article class="page-product-info-card">
+            <h3>Directions &amp; safe use</h3>
+            <p id="czDetailUsage">Follow the directions supplied on the original product packaging. Confirm product-specific use information with C'zars.</p>
+          </article>
+          <article class="page-product-info-card">
+            <h3>Skin-type guidance</h3>
+            <p>Product-specific skin-type suitability has not been confirmed in the supplied information. Please ask C'zars before use if you need guidance.</p>
+          </article>
+        </div>
+        <div class="page-product-disclaimer">
+          <strong>Product information notice</strong>
+          <p>Descriptions are based on supplied portfolio information and may require verification. Always read the original product packaging and follow its instructions. Confirm ingredients, directions and availability with C'zars before purchase.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="page-shell">
+        <div class="page-section-heading">
+          <p class="eyebrow">CONTINUE EXPLORING</p>
+          <h2>You may also like</h2>
+          <p>Discover more from the C'zars collection.</p>
+        </div>
+        <div class="page-related-grid" id="czRelatedProducts"></div>
+        <div class="page-related-footer"><a href="shop.html" class="button button-outline">View all products</a></div>
+      </div>
+    </section>
+  </main>
+  <div id="czFooterMount"></div>
+</body>
+</html>

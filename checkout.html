@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <title>Prepare a Product Enquiry | C'zars Cosmetics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar"><p>Everyday skincare, thoughtfully brought together</p><a href="shop.html">Explore the collection <span aria-hidden="true">↗</span></a></div>
+  <div id="czHeaderMount"></div>
+  <main>
+    <section class="page-banner"><div class="page-shell"><p class="eyebrow">PRODUCT ENQUIRY</p><h1>Prepare your message</h1><p>This is not a purchase or an order. Review the enquiry in WhatsApp and decide whether to send it.</p></div></section>
+    <section class="page-section"><div class="page-shell page-two-column">
+      <div><h2>Your selected products</h2><div id="pageCheckoutItems" class="page-enquiry-summary"></div><p><a href="cart.html">Edit your enquiry bag</a></p>
+        <div class="page-callout">C'zars must confirm pricing, availability, delivery options and any next steps. No payment is taken on this website.</div>
+      </div>
+      <form class="page-form" id="pageCheckoutForm">
+        <h2>Your contact preferences</h2>
+        <div class="page-form-grid">
+          <div class="page-form-group"><label for="pageCheckoutName">Full name</label><input id="pageCheckoutName" name="name" autocomplete="name" required minlength="2" maxlength="80"></div>
+          <div class="page-form-group"><label for="pageCheckoutPhone">Phone number</label><input id="pageCheckoutPhone" name="phone" type="tel" autocomplete="tel" required maxlength="25"></div>
+        </div>
+        <div class="page-form-group"><label for="pageCheckoutEmail">Email (optional)</label><input id="pageCheckoutEmail" name="email" type="email" autocomplete="email" maxlength="120"></div>
+        <div class="page-form-group"><label for="pageDeliveryMethod">Preferred fulfilment option (to confirm)</label><select id="pageDeliveryMethod" name="deliveryMethod" required><option value="">Select an option</option><option value="Delivery">Delivery — availability to confirm</option><option value="Collection">Collection — availability to confirm</option></select></div>
+        <div class="page-form-group" id="pageAddressField" hidden><label for="pageDeliveryAddress">Delivery address</label><textarea id="pageDeliveryAddress" name="address" autocomplete="street-address" maxlength="500"></textarea></div>
+        <div class="page-form-group"><label for="pageCheckoutNotes">Additional instructions (optional)</label><textarea id="pageCheckoutNotes" name="notes" maxlength="1000"></textarea></div>
+        <label class="page-checkbox"><input type="checkbox" required><span>I agree to prepare this enquiry with my contact and preference details in WhatsApp. I will review the message before choosing whether to send it. See the <a href="privacy.html">Privacy Policy</a>.</span></label>
+        <button class="button button-dark" type="submit" id="pageCheckoutSubmit">Prepare WhatsApp enquiry</button>
+        <p class="page-status" id="pageCheckoutStatus" role="status" aria-live="polite"></p>
+        <a class="button button-outline" id="pageSendWhatsApp" href="#" target="_blank" rel="noopener noreferrer" hidden>Open WhatsApp to review and send <span aria-hidden="true">↗</span></a>
+        <p class="page-shop-count">Your details are not saved by this page. Opening WhatsApp may provide message content to that service.</p>
+      </form>
+    </div></section>
+  </main>
+  <div id="czFooterMount"></div>
+</body>
+</html>

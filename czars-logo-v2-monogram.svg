@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics botanical seal monogram</title>
+  <desc id="description">Interlocking serif Cs and a small botanical sprig contained in a fine oval seal.</desc>
+  <circle cx="100" cy="100" r="92" fill="#F8F5EF" stroke="#E8DED0" stroke-width="1.5"/>
+  <ellipse cx="100" cy="104" rx="65" ry="76" fill="none" stroke="#C6A16B" stroke-width="1.5"/>
+  <path d="M99 35c-12-13-25-14-38-9 6 14 20 20 38 9ZM101 35c12-13 25-14 38-9-6 14-20 20-38 9Z" fill="#C6A16B"/>
+  <path d="M100 36v12" stroke="#C6A16B" stroke-width="1.4"/>
+  <text x="85" y="139" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="86">C</text>
+  <text x="115" y="139" text-anchor="middle" fill="#C6A16B" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="86">C</text>
+  <path d="M85 155h30" stroke="#C6A16B" stroke-width="1"/>
+</svg>

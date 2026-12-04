@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics light logo</title>
+  <desc id="description">The C'zars Cosmetics primary logo in dark brown and champagne gold on warm ivory.</desc>
+  <rect width="720" height="500" fill="#F8F5EF"/>
+  <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M350 93c-17-24-48-34-76-23-32 12-51 44-48 79 3 35 27 63 59 69 26 5 51-6 66-26" stroke-width="5"/>
+    <path d="M370 93c17-24 48-34 76-23 32 12 51 44 48 79-3 35-27 63-59 69-26 5-51-6-66-26" stroke-width="5"/>
+    <path d="M360 105c-2-29 9-51 29-69" stroke-width="2.2"/>
+    <path d="M389 37c22-2 38 8 44 27-22 4-38-6-44-27Z" fill="#C6A16B" stroke-width="1.5"/>
+    <path d="M389 38c10 9 19 17 28 26" stroke="#F8F5EF" stroke-width="1.4"/>
+    <path d="M346 225h28" stroke-width="1.4"/>
+  </g>
+  <text x="360" y="337" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="82" font-weight="400" letter-spacing="1.2">C'zars</text>
+  <text x="360" y="386" text-anchor="middle" fill="#C6A16B" font-family="'Helvetica Neue', Arial, sans-serif" font-size="20" font-weight="500" letter-spacing="10">COSMETICS</text>
+  <path d="M286 419h148" stroke="#E8DED0" stroke-width="1"/>
+  <text x="360" y="454" text-anchor="middle" fill="#81786D" font-family="'Helvetica Neue', Arial, sans-serif" font-size="11" letter-spacing="3.1">CARE • CONFIDENCE • CLARITY</text>
+</svg>

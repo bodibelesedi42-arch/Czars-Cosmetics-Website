@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 132" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics botanical seal horizontal logo</title>
+  <desc id="description">A framed interlocking CC monogram with botanical detail beside the exact C'zars Cosmetics wordmark.</desc>
+  <ellipse cx="62" cy="66" rx="43" ry="53" fill="none" stroke="#C6A16B" stroke-width="1.4"/>
+  <path d="M61 21c-9-10-19-11-28-7 5 10 15 14 28 7ZM63 21c9-10 19-11 28-7-5 10-15 14-28 7Z" fill="#C6A16B"/>
+  <path d="M62 22v8" stroke="#C6A16B" stroke-width="1"/>
+  <text x="50" y="89" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="63">C</text>
+  <text x="74" y="89" text-anchor="middle" fill="#C6A16B" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="63">C</text>
+  <path d="M128 25v82" stroke="#E8DED0" stroke-width="1.5"/>
+  <text x="153" y="69" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="51" font-weight="400" letter-spacing=".3">C'zars</text>
+  <text x="156" y="98" fill="#956B52" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="6.1">COSMETICS</text>
+</svg>

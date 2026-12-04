@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 150" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics skincare jar horizontal logo</title>
+  <desc id="description">A champagne-gold jar and droplet emblem with a diagonal slash, beside the C'zars Cosmetics wordmark.</desc>
+  <g transform="translate(15 5) scale(.58)">
+    <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M120 32c-17 22-38 42-38 65a38 38 0 0 0 76 0c0-23-21-43-38-65Z" stroke-width="4"/>
+      <path d="m95 98 50-35" stroke="#302A23" stroke-width="7"/>
+      <path d="M85 124c10 8 22 12 35 12s25-4 35-12" stroke-width="2"/>
+      <path d="M76 141h88c6 0 10 4 10 10v10H66v-10c0-6 4-10 10-10Z" fill="#E8DED0" stroke-width="3"/>
+      <path d="M72 161h96l12 16v39c0 9-7 16-16 16H76c-9 0-16-7-16-16v-39l12-16Z" stroke-width="4"/>
+      <path d="M62 179h116" stroke-width="2"/>
+    </g>
+    <path d="M82 97c0-23 21-43 38-65 17 22 38 42 38 65a38 38 0 0 1-76 0Z" fill="#C6A16B" fill-opacity=".08"/>
+    <path d="m95 98 50-35" fill="none" stroke="#956B52" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <path d="M158 25v100" stroke="#E8DED0" stroke-width="1.5"/>
+  <text x="188" y="78" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="55" font-weight="400">C'zars</text>
+  <text x="192" y="110" fill="#956B52" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="6.2">COSMETICS</text>
+</svg>

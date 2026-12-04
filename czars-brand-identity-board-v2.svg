@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics botanical seal identity</title>
+  <desc id="description">A luxury cosmetics identity board featuring the botanical seal logo, horizontal signature, monogram and dark and light logo variations.</desc>
+  <rect width="1600" height="1200" fill="#F8F5EF"/>
+  <path d="M74 63h1452" stroke="#E8DED0"/>
+  <text x="90" y="48" fill="#81786D" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">C'ZARS COSMETICS / BRAND IDENTITY 02</text>
+  <text x="1510" y="48" fill="#81786D" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" text-anchor="end">BOTANICAL SEAL</text>
+
+  <rect x="74" y="91" width="1452" height="598" rx="4" fill="#FBF9F4"/>
+  <text x="112" y="132" fill="#956B52" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">01 / PRIMARY SIGNATURE</text>
+  <g transform="translate(440 104)">
+    <ellipse cx="360" cy="158" rx="91" ry="104" fill="none" stroke="#C6A16B" stroke-width="1.5"/>
+    <path d="M288 90c17-22 41-35 72-38M432 90c-17-22-41-35-72-38" fill="none" stroke="#C6A16B" stroke-width="1.5" stroke-linecap="round"/>
+    <path d="M358 57c-16-18-36-20-52-12 9 18 27 26 52 12ZM362 57c16-18 36-20 52-12-9 18-27 26-52 12Z" fill="#C6A16B"/>
+    <path d="M360 58v20" fill="none" stroke="#C6A16B" stroke-width="1.4"/>
+    <text x="332" y="194" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="118">C</text>
+    <text x="388" y="194" text-anchor="middle" fill="#C6A16B" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="118">C</text>
+    <path d="M335 222h50" stroke="#C6A16B" stroke-width="1"/>
+    <text x="360" y="337" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="82">C'zars</text>
+    <text x="360" y="386" text-anchor="middle" fill="#956B52" font-family="Arial, sans-serif" font-size="20" letter-spacing="10">COSMETICS</text>
+    <path d="M292 419h136" stroke="#E8DED0"/>
+    <text x="360" y="454" text-anchor="middle" fill="#81786D" font-family="Arial, sans-serif" font-size="11" letter-spacing="3.1">CARE • CONFIDENCE • CLARITY</text>
+  </g>
+
+  <text x="90" y="737" fill="#956B52" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">02 / SIGNATURE VARIATIONS</text>
+  <rect x="74" y="763" width="710" height="232" rx="4" fill="#FBF9F4"/>
+  <text x="102" y="798" fill="#81786D" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">HORIZONTAL / DIGITAL &amp; PACKAGING</text>
+  <g transform="translate(130 834) scale(.8)">
+    <ellipse cx="62" cy="66" rx="43" ry="53" fill="none" stroke="#C6A16B" stroke-width="1.4"/>
+    <path d="M61 21c-9-10-19-11-28-7 5 10 15 14 28 7ZM63 21c9-10 19-11 28-7-5 10-15 14-28 7Z" fill="#C6A16B"/>
+    <path d="M62 22v8" stroke="#C6A16B"/>
+    <text x="50" y="89" text-anchor="middle" fill="#302A23" font-family="Georgia, serif" font-size="63">C</text>
+    <text x="74" y="89" text-anchor="middle" fill="#C6A16B" font-family="Georgia, serif" font-size="63">C</text>
+    <path d="M128 25v82" stroke="#E8DED0" stroke-width="1.5"/>
+    <text x="153" y="69" fill="#302A23" font-family="Georgia, serif" font-size="51">C'zars</text>
+    <text x="156" y="98" fill="#956B52" font-family="Arial, sans-serif" font-size="13" letter-spacing="6.1">COSMETICS</text>
+  </g>
+
+  <rect x="806" y="763" width="346" height="232" rx="4" fill="#302A23"/>
+  <text x="834" y="798" fill="#D9CBB8" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">DARK APPLICATION</text>
+  <g transform="translate(911 817) scale(.65)">
+    <ellipse cx="170" cy="85" rx="88" ry="91" fill="none" stroke="#C6A16B" stroke-width="1.5"/>
+    <path d="M169 16c-15-16-31-17-46-10 7 15 24 22 46 10ZM171 16c15-16 31-17 46-10-7 15-24 22-46 10Z" fill="#C6A16B"/>
+    <text x="146" y="119" text-anchor="middle" fill="#F8F5EF" font-family="Georgia, serif" font-size="100">C</text>
+    <text x="194" y="119" text-anchor="middle" fill="#C6A16B" font-family="Georgia, serif" font-size="100">C</text>
+    <text x="170" y="216" text-anchor="middle" fill="#F8F5EF" font-family="Georgia, serif" font-size="42">C'zars</text>
+    <text x="170" y="243" text-anchor="middle" fill="#C6A16B" font-family="Arial, sans-serif" font-size="11" letter-spacing="5">COSMETICS</text>
+  </g>
+
+  <rect x="1174" y="763" width="352" height="232" rx="4" fill="#E8DED0"/>
+  <text x="1202" y="798" fill="#81786D" font-family="Arial, sans-serif" font-size="11" letter-spacing="2">LIGHT APPLICATION</text>
+  <g transform="translate(1240 817) scale(.65)">
+    <ellipse cx="170" cy="85" rx="88" ry="91" fill="none" stroke="#C6A16B" stroke-width="1.5"/>
+    <path d="M169 16c-15-16-31-17-46-10 7 15 24 22 46 10ZM171 16c15-16 31-17 46-10-7 15-24 22-46 10Z" fill="#C6A16B"/>
+    <text x="146" y="119" text-anchor="middle" fill="#302A23" font-family="Georgia, serif" font-size="100">C</text>
+    <text x="194" y="119" text-anchor="middle" fill="#956B52" font-family="Georgia, serif" font-size="100">C</text>
+    <text x="170" y="216" text-anchor="middle" fill="#302A23" font-family="Georgia, serif" font-size="42">C'zars</text>
+    <text x="170" y="243" text-anchor="middle" fill="#956B52" font-family="Arial, sans-serif" font-size="11" letter-spacing="5">COSMETICS</text>
+  </g>
+
+  <rect x="74" y="1017" width="442" height="115" rx="4" fill="#FBF9F4" stroke="#E8DED0"/>
+  <text x="98" y="1046" fill="#81786D" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">CORE PALETTE</text>
+  <rect x="98" y="1062" width="70" height="42" rx="2" fill="#F8F5EF" stroke="#E8DED0"/>
+  <rect x="178" y="1062" width="70" height="42" rx="2" fill="#C6A16B"/>
+  <rect x="258" y="1062" width="70" height="42" rx="2" fill="#302A23"/>
+  <rect x="338" y="1062" width="70" height="42" rx="2" fill="#E8DED0"/>
+  <text x="443" y="1088" text-anchor="middle" fill="#81786D" font-family="Arial, sans-serif" font-size="9" letter-spacing="1.5">IVORY / GOLD / CACAO / SAND</text>
+
+  <rect x="538" y="1017" width="614" height="115" rx="4" fill="#FBF9F4" stroke="#E8DED0"/>
+  <text x="565" y="1047" fill="#81786D" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">STANDALONE MONOGRAM</text>
+  <g transform="translate(575 1055) scale(.46)">
+    <circle cx="100" cy="100" r="92" fill="#F8F5EF" stroke="#E8DED0" stroke-width="2"/>
+    <ellipse cx="100" cy="104" rx="65" ry="76" fill="none" stroke="#C6A16B" stroke-width="2"/>
+    <path d="M99 35c-12-13-25-14-38-9 6 14 20 20 38 9ZM101 35c12-13 25-14 38-9-6 14-20 20-38 9Z" fill="#C6A16B"/>
+    <text x="85" y="139" text-anchor="middle" fill="#302A23" font-family="Georgia, serif" font-size="86">C</text>
+    <text x="115" y="139" text-anchor="middle" fill="#C6A16B" font-family="Georgia, serif" font-size="86">C</text>
+  </g>
+  <text x="685" y="1102" fill="#302A23" font-family="Georgia, serif" font-size="25">A botanical seal for everyday ritual.</text>
+  <path d="M1174 1017h352v115h-352z" fill="#F8F5EF"/>
+  <text x="1202" y="1057" fill="#956B52" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">C'ZARS COSMETICS</text>
+  <text x="1202" y="1093" fill="#302A23" font-family="Georgia, serif" font-size="18">Cared-for skin, considered design.</text>
+</svg>

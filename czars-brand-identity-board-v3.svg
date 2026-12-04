@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1200" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics jar and droplet brand identity</title>
+  <desc id="description">A luxury skincare brand identity board showing the C'zars Cosmetics jar-and-droplet logo on ivory and espresso, a standalone emblem and a champagne-gold embossed cream jar presentation.</desc>
+  <defs>
+    <linearGradient id="jar" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#fffdf8"/>
+      <stop offset=".48" stop-color="#eee7da"/>
+      <stop offset="1" stop-color="#d8cbb8"/>
+    </linearGradient>
+    <linearGradient id="lid" x1="0" x2="0" y1="0" y2="1">
+      <stop offset="0" stop-color="#d8bf91"/>
+      <stop offset=".5" stop-color="#c6a16b"/>
+      <stop offset="1" stop-color="#a98350"/>
+    </linearGradient>
+    <linearGradient id="goldEmboss" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#9d7644"/>
+      <stop offset=".42" stop-color="#d3b77f"/>
+      <stop offset=".72" stop-color="#a78350"/>
+      <stop offset="1" stop-color="#e0c895"/>
+    </linearGradient>
+    <filter id="shadow" x="-.3" y="-.3" width="1.6" height="1.8">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="13"/>
+      <feOffset dy="15"/>
+      <feComponentTransfer><feFuncA type="linear" slope=".18"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1600" height="1200" fill="#F8F5EF"/>
+  <path d="M74 63h1452" stroke="#E8DED0"/>
+  <text x="90" y="48" fill="#81786D" font-family="Arial, sans-serif" font-size="13" letter-spacing="3">C'ZARS COSMETICS / BRAND IDENTITY 03</text>
+  <text x="1510" y="48" fill="#81786D" font-family="Arial, sans-serif" font-size="12" letter-spacing="2" text-anchor="end">THE HYDRATION SIGNATURE</text>
+
+  <rect x="74" y="91" width="710" height="574" rx="4" fill="#FBF9F4"/>
+  <text x="108" y="132" fill="#956B52" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">01 / PRIMARY SIGNATURE</text>
+  <g transform="translate(77 118) scale(.91)">
+    <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M360 42c-21 27-48 53-48 81a48 48 0 0 0 96 0c0-28-27-54-48-81Z" stroke-width="4"/>
+      <path d="m329 124 59-42" stroke="#302A23" stroke-width="7"/>
+      <path d="M315 158c12 10 29 15 45 15s33-5 45-15" stroke-width="2"/>
+      <path d="M303 179h114c7 0 13 6 13 13v13H290v-13c0-7 6-13 13-13Z" fill="#E8DED0" stroke-width="3"/>
+      <path d="M297 206h126l16 21v109c0 17-13 30-30 30h-98c-17 0-30-13-30-30V227l16-21Z" stroke-width="4"/>
+      <path d="M281 228h158M300 343h120" stroke-width="2"/>
+    </g>
+    <path d="M312 123c0-27 27-53 48-81 21 27 48 53 48 81a48 48 0 0 1-96 0Z" fill="#C6A16B" fill-opacity=".08"/>
+    <path d="m329 124 59-42" fill="none" stroke="#956B52" stroke-width="5" stroke-linecap="round"/>
+    <text x="360" y="445" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="82">C'zars</text>
+    <text x="360" y="491" text-anchor="middle" fill="#956B52" font-family="Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="10">COSMETICS</text>
+  </g>
+
+  <rect x="806" y="91" width="720" height="574" rx="4" fill="#302A23"/>
+  <text x="840" y="132" fill="#D9CBB8" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">02 / REVERSED SIGNATURE</text>
+  <g transform="translate(803 118) scale(.91)">
+    <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M360 42c-21 27-48 53-48 81a48 48 0 0 0 96 0c0-28-27-54-48-81Z" stroke-width="4"/>
+      <path d="m329 124 59-42" stroke="#F8F5EF" stroke-width="7"/>
+      <path d="M315 158c12 10 29 15 45 15s33-5 45-15" stroke-width="2"/>
+      <path d="M303 179h114c7 0 13 6 13 13v13H290v-13c0-7 6-13 13-13Z" fill="#67584A" stroke-width="3"/>
+      <path d="M297 206h126l16 21v109c0 17-13 30-30 30h-98c-17 0-30-13-30-30V227l16-21Z" stroke-width="4"/>
+      <path d="M281 228h158M300 343h120" stroke-width="2"/>
+    </g>
+    <path d="M312 123c0-27 27-53 48-81 21 27 48 53 48 81a48 48 0 0 1-96 0Z" fill="#C6A16B" fill-opacity=".12"/>
+    <path d="m329 124 59-42" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+    <text x="360" y="445" text-anchor="middle" fill="#F8F5EF" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="82">C'zars</text>
+    <text x="360" y="491" text-anchor="middle" fill="#C6A16B" font-family="Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="10">COSMETICS</text>
+  </g>
+
+  <rect x="74" y="695" width="456" height="420" rx="4" fill="#E8DED0"/>
+  <text x="108" y="737" fill="#81786D" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">03 / EMBLEM</text>
+  <circle cx="302" cy="925" r="148" fill="#F8F5EF" stroke="#D8CBB8" stroke-width="2"/>
+  <g transform="translate(182 805) scale(1)">
+    <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M120 32c-17 22-38 42-38 65a38 38 0 0 0 76 0c0-23-21-43-38-65Z" stroke-width="4"/>
+      <path d="m95 98 50-35" stroke="#302A23" stroke-width="7"/>
+      <path d="M85 124c10 8 22 12 35 12s25-4 35-12" stroke-width="2"/>
+      <path d="M76 141h88c6 0 10 4 10 10v10H66v-10c0-6 4-10 10-10Z" fill="#E8DED0" stroke-width="3"/>
+      <path d="M72 161h96l12 16v39c0 9-7 16-16 16H76c-9 0-16-7-16-16v-39l12-16Z" stroke-width="4"/>
+      <path d="M62 179h116" stroke-width="2"/>
+    </g>
+    <path d="M82 97c0-23 21-43 38-65 17 22 38 42 38 65a38 38 0 0 1-76 0Z" fill="#C6A16B" fill-opacity=".08"/>
+    <path d="m95 98 50-35" fill="none" stroke="#956B52" stroke-width="5" stroke-linecap="round"/>
+  </g>
+  <text x="302" y="1075" text-anchor="middle" fill="#81786D" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">LID / LABEL / SOCIAL MARK</text>
+
+  <rect x="552" y="695" width="974" height="420" rx="4" fill="#FBF9F4"/>
+  <text x="586" y="737" fill="#956B52" font-family="Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="3">04 / PACKAGING STUDY</text>
+  <path d="M600 1030h875" stroke="#E8DED0" stroke-width="2"/>
+  <g filter="url(#shadow)">
+    <ellipse cx="1063" cy="1020" rx="296" ry="23" fill="#302A23" fill-opacity=".12"/>
+    <path d="M829 829h468l-22 187c-3 26-23 45-49 45H900c-26 0-46-19-49-45l-22-187Z" fill="url(#jar)" stroke="#d4c6b3" stroke-width="2"/>
+    <ellipse cx="1063" cy="829" rx="234" ry="27" fill="#eee7da" stroke="#d4c6b3" stroke-width="2"/>
+    <path d="M828 817c0-15 105-28 235-28s235 13 235 28v31c0 15-105 28-235 28S828 863 828 848v-31Z" fill="url(#lid)" stroke="#a78350" stroke-width="2"/>
+    <ellipse cx="1063" cy="817" rx="235" ry="28" fill="#d4b77e" stroke="#a78350" stroke-width="2"/>
+    <ellipse cx="1063" cy="817" rx="218" ry="20" fill="none" stroke="#e8d4a9" stroke-width="1"/>
+    <g transform="translate(997 870) scale(.55)">
+      <g fill="none" stroke="url(#goldEmboss)" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M120 32c-17 22-38 42-38 65a38 38 0 0 0 76 0c0-23-21-43-38-65Z" stroke-width="4"/>
+        <path d="m95 98 50-35" stroke="#f1dfb8" stroke-width="7"/>
+        <path d="M85 124c10 8 22 12 35 12s25-4 35-12" stroke-width="2"/>
+        <path d="M76 141h88c6 0 10 4 10 10v10H66v-10c0-6 4-10 10-10Z" stroke-width="3"/>
+        <path d="M72 161h96l12 16v39c0 9-7 16-16 16H76c-9 0-16-7-16-16v-39l12-16Z" stroke-width="4"/>
+        <path d="M62 179h116" stroke-width="2"/>
+      </g>
+    </g>
+  </g>
+  <text x="1063" y="1090" text-anchor="middle" fill="#81786D" font-family="Arial, sans-serif" font-size="10" letter-spacing="2">CHAMPAGNE EMBLEM ON A SOFT IVORY CREAM JAR</text>
+</svg>

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, follow">
+  <meta name="description" content="Review your C'zars Cosmetics product enquiry list and prepare a message for the brand.">
+  <title>Your Enquiry Bag | C'zars Cosmetics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+
+<body class="cz-cart-body">
+  <div class="announcement-bar">
+    <p>Everyday skincare, thoughtfully brought together</p>
+    <a href="shop.html">Explore the collection <span aria-hidden="true">↗</span></a>
+  </div>
+
+  <div id="czHeaderMount"></div>
+
+  <main class="cz-cart-page">
+    <section class="cz-cart-heading" aria-labelledby="cartPageTitle">
+      <nav class="cz-cart-breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html">Home</a><span aria-hidden="true">/</span>
+        <a href="shop.html">Shop</a><span aria-hidden="true">/</span>
+        <span aria-current="page">Your enquiry bag</span>
+      </nav>
+      <span class="cz-cart-eyebrow">YOUR SELECTION</span>
+      <h1 id="cartPageTitle">Your enquiry bag<span aria-hidden="true">.</span></h1>
+      <p>Review the products and quantities you would like to ask C'zars about.</p>
+    </section>
+
+    <section class="cz-cart-layout" aria-label="Your enquiry bag">
+      <div class="cz-cart-main">
+        <div class="cz-cart-list-heading">
+          <div>
+            <h2>Your products</h2>
+            <span id="pageCartCount" aria-live="polite">0 items</span>
+          </div>
+          <a href="shop.html" class="cz-cart-continue">Continue browsing <span aria-hidden="true">→</span></a>
+        </div>
+
+        <p class="page-status cz-cart-status" id="pageCartStatus" role="status" aria-live="polite"></p>
+        <div id="pageCartList" class="cz-cart-items" aria-live="polite"></div>
+        <div id="pageCartEmpty" class="cz-cart-empty" hidden>
+          <div class="cz-cart-empty-icon" aria-hidden="true">✧</div>
+          <span class="cz-cart-eyebrow">NOTHING HERE JUST YET</span>
+          <h2>Your list is waiting.</h2>
+          <p>Explore the C'zars Cosmetics collection and add products you would like to enquire about.</p>
+          <a href="shop.html" class="cz-cart-primary-button">Explore the collection</a>
+        </div>
+
+        <div class="cz-cart-assurance">
+          <div class="cz-cart-assurance-item">
+            <span aria-hidden="true">✧</span>
+            <div><strong>Thoughtfully selected</strong><p>Explore the C'zars collection.</p></div>
+          </div>
+          <div class="cz-cart-assurance-item">
+            <span aria-hidden="true">♡</span>
+            <div><strong>Personal assistance</strong><p>Contact us if you need help choosing.</p></div>
+          </div>
+        </div>
+      </div>
+
+      <aside class="cz-cart-summary" id="pageCartActions" aria-labelledby="cartSummaryTitle" hidden>
+        <span class="cz-cart-eyebrow">ENQUIRY OVERVIEW</span>
+        <h2 id="cartSummaryTitle">Your enquiry</h2>
+        <div class="cz-cart-summary-line">
+          <span>Products</span>
+          <strong id="pageCartSummaryCount">0</strong>
+        </div>
+        <div class="cz-cart-summary-line">
+          <span>Pricing</span>
+          <strong class="cz-cart-muted">Confirmed on enquiry</strong>
+        </div>
+        <div class="cz-cart-summary-line">
+          <span>Availability</span>
+          <strong class="cz-cart-muted">Confirmed on enquiry</strong>
+        </div>
+        <div class="cz-cart-summary-divider"></div>
+        <p class="cz-cart-price-note">No prices, totals or stock status are calculated here. C'zars will confirm current details directly.</p>
+        <a href="checkout.html" class="cz-cart-primary-button">
+          Prepare an enquiry <span aria-hidden="true">→</span>
+        </a>
+        <a href="shop.html" class="cz-cart-back-link">Continue browsing</a>
+        <div class="cz-cart-secure-note">
+          <span aria-hidden="true">♡</span>
+          <p>This is an enquiry list, not an order. No payment is taken on this website.</p>
+        </div>
+      </aside>
+    </section>
+
+    <section class="cz-cart-help">
+      <div>
+        <span class="cz-cart-eyebrow">NEED A LITTLE HELP?</span>
+        <h2>We're happy to assist.</h2>
+        <p>Have a question about a product or availability? Speak to the C'zars team.</p>
+      </div>
+      <a href="https://wa.me/447577967600?text=Hello%20C%27zars%20Cosmetics%2C%20I%20need%20assistance%20with%20my%20product%20enquiry."
+         target="_blank" rel="noopener noreferrer" class="cz-cart-help-link">
+        Chat on WhatsApp →
+      </a>
+    </section>
+  </main>
+
+  <div id="czFooterMount"></div>
+</body>
+</html>

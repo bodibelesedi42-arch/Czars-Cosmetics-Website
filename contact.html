@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3eb">
+  <meta name="description" content="Contact C'zars Cosmetics for product enquiries, order assistance, availability and customer support.">
+  <link rel="canonical" href="https://YOUR-DOMAIN.co.za/contact.html">
+  <title>Contact Us | C'zars Cosmetics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/navigation.js" defer></script>
+  <script src="js/contact.js" defer></script>
+</head>
+
+<body class="cz-contact-body">
+  <div class="announcement-bar">
+    <p>Everyday skincare, thoughtfully brought together</p>
+    <a href="shop.html">Explore the collection <span aria-hidden="true">↗</span></a>
+  </div>
+  <div id="czHeaderMount"></div>
+
+  <main>
+    <section class="cz-contact-hero" aria-labelledby="czContactTitle">
+      <div class="cz-contact-hero-inner">
+        <nav class="cz-contact-breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Contact</span>
+        </nav>
+        <span class="cz-contact-eyebrow">WE'RE HERE TO HELP</span>
+        <h1 id="czContactTitle">Let's start a<br><em>conversation.</em></h1>
+        <p>Have a question about our products, need help with an order or simply want to know more about C'zars? We'd love to hear from you.</p>
+        <div class="cz-contact-hero-actions">
+          <a href="#czContactFormSection" class="cz-contact-primary-button">Send an enquiry →</a>
+          <a href="https://wa.me/447577967600?text=Hello%20C%27zars%20Cosmetics"
+             target="_blank" rel="noopener noreferrer" class="cz-contact-secondary-button">WhatsApp us</a>
+        </div>
+      </div>
+      <div class="cz-contact-hero-decoration" aria-hidden="true">
+        <span>C</span><small>C'ZARS COSMETICS</small>
+      </div>
+    </section>
+
+    <section class="cz-contact-information" aria-labelledby="czContactInfoTitle">
+      <div class="cz-contact-info-heading">
+        <span class="cz-contact-eyebrow">GET IN TOUCH</span>
+        <h2 id="czContactInfoTitle">We're only a message away.</h2>
+        <p>Choose the most convenient way to reach our team.</p>
+      </div>
+      <div class="cz-contact-info-grid">
+        <article class="cz-contact-info-card">
+          <span class="cz-contact-info-icon" aria-hidden="true">◉</span>
+          <span class="cz-contact-card-label">DIRECT SUPPORT</span>
+          <h3>WhatsApp</h3>
+          <p>Contact us directly for product enquiries, assistance and order-related questions.</p>
+          <a href="https://wa.me/447577967600" target="_blank" rel="noopener noreferrer">Start a conversation →</a>
+        </article>
+        <article class="cz-contact-info-card">
+          <span class="cz-contact-info-icon" aria-hidden="true">✉</span>
+          <span class="cz-contact-card-label">WRITTEN ENQUIRIES</span>
+          <h3>Email</h3>
+          <p>Prefer email? Contact us directly and include the details we need to assist.</p>
+          <a href="mailto:Czarexfoliating@gmail.com">Czarexfoliating@gmail.com →</a>
+        </article>
+        <article class="cz-contact-info-card">
+          <span class="cz-contact-info-icon" aria-hidden="true">♡</span>
+          <span class="cz-contact-card-label">CUSTOMER CARE</span>
+          <h3>Personal assistance</h3>
+          <p>Need help choosing a product or understanding product information? We're happy to assist.</p>
+          <a href="faq.html">Visit our FAQs →</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="cz-contact-form-section" id="czContactFormSection" aria-labelledby="czContactFormTitle">
+      <div class="cz-contact-form-intro">
+        <span class="cz-contact-eyebrow">SEND US A MESSAGE</span>
+        <h2 id="czContactFormTitle">We'd love to<br>hear from <em>you.</em></h2>
+        <p>Complete the form with a few details about your enquiry. The more information you provide, the easier it will be for us to assist.</p>
+        <div class="cz-contact-form-note">
+          <span aria-hidden="true">✧</span>
+          <p>Please provide accurate contact details so that we can get back to you.</p>
+        </div>
+        <div class="cz-contact-quick-whatsapp">
+          <span>Prefer a direct conversation?</span>
+          <a href="https://wa.me/447577967600?text=Hello%20C%27zars%20Cosmetics%2C%20I%20have%20an%20enquiry."
+             target="_blank" rel="noopener noreferrer">Message us on WhatsApp →</a>
+        </div>
+      </div>
+
+      <div class="cz-contact-form-card">
+        <form id="czCustomerContactForm" novalidate>
+          <div class="cz-contact-form-heading">
+            <h3>Customer enquiry</h3>
+            <p>Fields marked with * are required.</p>
+          </div>
+          <div class="cz-contact-form-row">
+            <div class="cz-contact-field">
+              <label for="czContactName">Full name *</label>
+              <input type="text" id="czContactName" name="name" placeholder="Your full name"
+                     autocomplete="name" maxlength="100" required aria-describedby="czContactNameError">
+              <span class="cz-contact-field-error" id="czContactNameError" data-error-for="name"></span>
+            </div>
+            <div class="cz-contact-field">
+              <label for="czContactEmail">Email address *</label>
+              <input type="email" id="czContactEmail" name="email" placeholder="you@example.com"
+                     autocomplete="email" maxlength="150" required aria-describedby="czContactEmailError">
+              <span class="cz-contact-field-error" id="czContactEmailError" data-error-for="email"></span>
+            </div>
+          </div>
+          <div class="cz-contact-form-row">
+            <div class="cz-contact-field">
+              <label for="czContactPhone">Phone number</label>
+              <input type="tel" id="czContactPhone" name="phone" placeholder="Your contact number"
+                     autocomplete="tel" maxlength="30" aria-describedby="czContactPhoneError">
+              <span class="cz-contact-field-error" id="czContactPhoneError" data-error-for="phone"></span>
+            </div>
+            <div class="cz-contact-field">
+              <label for="czContactSubject">Enquiry type *</label>
+              <select id="czContactSubject" name="subject" required aria-describedby="czContactSubjectError">
+                <option value="">Select an enquiry</option>
+                <option value="Product information">Product information</option>
+                <option value="Product pricing">Product pricing</option>
+                <option value="Product availability">Product availability</option>
+                <option value="Order assistance">Order assistance</option>
+                <option value="Delivery enquiry">Delivery enquiry</option>
+                <option value="Business enquiry">Business enquiry</option>
+                <option value="General enquiry">General enquiry</option>
+                <option value="Other">Other</option>
+              </select>
+              <span class="cz-contact-field-error" id="czContactSubjectError" data-error-for="subject"></span>
+            </div>
+          </div>
+          <div class="cz-contact-field">
+            <label for="czContactOrder">Order reference</label>
+            <input type="text" id="czContactOrder" name="orderReference"
+                   placeholder="Optional order reference" maxlength="80">
+          </div>
+          <div class="cz-contact-field">
+            <label for="czContactMessage">Your message *</label>
+            <textarea id="czContactMessage" name="message" rows="6" maxlength="3000"
+                      placeholder="Tell us how we can help..." required
+                      aria-describedby="czContactCharacterCount czContactMessageError"></textarea>
+            <div class="cz-contact-character-count"><span id="czContactCharacterCount">0</span>/3000</div>
+            <span class="cz-contact-field-error" id="czContactMessageError" data-error-for="message"></span>
+          </div>
+
+          <div class="cz-contact-honeypot" aria-hidden="true">
+            <label for="czContactWebsite">Leave this field empty</label>
+            <input type="text" id="czContactWebsite" name="website" tabindex="-1" autocomplete="off">
+          </div>
+
+          <label class="cz-contact-consent" for="czContactConsent">
+            <input type="checkbox" id="czContactConsent" name="consent" required aria-describedby="czContactConsentError">
+            <span>I agree that C'zars Cosmetics may use the information I provide to respond to this enquiry. * <a href="privacy.html">Privacy Policy</a></span>
+          </label>
+          <span class="cz-contact-field-error" id="czContactConsentError" data-error-for="consent"></span>
+
+          <div class="cz-contact-form-status" id="czContactFormStatus" role="status" aria-live="polite"></div>
+          <button type="submit" class="cz-contact-submit" id="czContactSubmit">
+            <span>Prepare WhatsApp enquiry</span><span aria-hidden="true">→</span>
+          </button>
+          <p class="cz-contact-form-disclaimer">This prepares a message in WhatsApp. It does not create an order or guarantee product availability, and it will not be sent until you choose Send.</p>
+        </form>
+      </div>
+    </section>
+
+    <section class="cz-contact-support">
+      <div class="cz-contact-support-inner">
+        <div>
+          <span class="cz-contact-eyebrow">CUSTOMER ASSISTANCE</span>
+          <h2>Sometimes it's easier<br>to simply <em>talk.</em></h2>
+          <p>Reach out to us directly on WhatsApp for a more immediate conversation.</p>
+        </div>
+        <a href="https://wa.me/447577967600?text=Hello%20C%27zars%20Cosmetics"
+           target="_blank" rel="noopener noreferrer" class="cz-contact-support-button">Chat with us →</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="czFooterMount"></div>
+</body>
+</html>

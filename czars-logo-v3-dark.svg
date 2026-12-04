@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 560" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics reversed skincare jar logo</title>
+  <desc id="description">The C'zars Cosmetics jar-and-droplet emblem and wordmark in champagne gold and ivory on deep espresso brown.</desc>
+  <rect width="720" height="560" fill="#302A23"/>
+  <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M360 42c-21 27-48 53-48 81a48 48 0 0 0 96 0c0-28-27-54-48-81Z" stroke-width="4"/>
+    <path d="m329 124 59-42" stroke="#F8F5EF" stroke-width="7"/>
+    <path d="M315 158c12 10 29 15 45 15s33-5 45-15" stroke-width="2"/>
+    <path d="M303 179h114c7 0 13 6 13 13v13H290v-13c0-7 6-13 13-13Z" fill="#67584A" stroke-width="3"/>
+    <path d="M297 206h126l16 21v109c0 17-13 30-30 30h-98c-17 0-30-13-30-30V227l16-21Z" stroke-width="4"/>
+    <path d="M281 228h158" stroke-width="2"/>
+    <path d="M300 343h120" stroke-width="2"/>
+    <path d="M313 249v72" stroke="#67584A" stroke-width="2"/>
+  </g>
+  <path d="M312 123c0-27 27-53 48-81 21 27 48 53 48 81a48 48 0 0 1-96 0Z" fill="#C6A16B" fill-opacity=".12"/>
+  <path d="m329 124 59-42" fill="none" stroke="#F8F5EF" stroke-width="5" stroke-linecap="round"/>
+  <text x="360" y="445" text-anchor="middle" fill="#F8F5EF" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="82" font-weight="400" letter-spacing=".8">C'zars</text>
+  <text x="360" y="491" text-anchor="middle" fill="#C6A16B" font-family="'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="600" letter-spacing="10">COSMETICS</text>
+  <path d="M302 517h116" stroke="#67584A" stroke-width="1"/>
+</svg>

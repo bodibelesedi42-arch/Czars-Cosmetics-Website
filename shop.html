@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore the C'zars Cosmetics collection of cleansing, targeted skincare, exfoliation and moisture-care products.">
+  <link rel="canonical" href="https://YOUR-DOMAIN.co.za/shop.html">
+  <title>Shop the Collection | C'zars Cosmetics</title>
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/products.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/pages.js" defer></script>
+</head>
+<body>
+  <div class="announcement-bar"><p>Everyday skincare, thoughtfully brought together</p><a href="index.html#collection">Explore the collection <span aria-hidden="true">↗</span></a></div>
+  <div id="czHeaderMount"></div>
+  <main>
+    <section class="cz-shop-hero">
+      <div class="page-shell cz-shop-hero-inner">
+        <div class="cz-shop-hero-content">
+          <span class="eyebrow">THE C'ZARS COLLECTION</span>
+          <h1>Discover your<br>everyday essentials.</h1>
+          <p>Explore skincare and personal-care products. Find product information, discover the collection and enquire about the items that interest you.</p>
+          <a href="#czShopCollection" class="button button-dark">Explore the collection <span aria-hidden="true">↘</span></a>
+        </div>
+        <div class="cz-shop-hero-image">
+          <img
+            src="assets/images/product-collection.jpg"
+            alt="C'zars Cosmetics product collection"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section" id="czShopCollection">
+      <div class="page-shell">
+        <div class="page-section-heading">
+          <p class="eyebrow">FIND YOUR FAVOURITES</p>
+          <h2>Explore the collection</h2>
+          <p>Browse the available C'zars Cosmetics collection below. Prices and availability are confirmed during enquiry.</p>
+        </div>
+
+        <div class="cz-shop-controls">
+          <div class="cz-shop-search">
+            <label for="pageProductSearch">Search products</label>
+            <div class="cz-search-input-wrap">
+              <span aria-hidden="true">⌕</span>
+              <input id="pageProductSearch" type="search" placeholder="Search skincare, soaps..." autocomplete="off">
+            </div>
+          </div>
+          <div class="cz-shop-filter">
+            <label for="pageCategoryFilter">Category</label>
+            <select id="pageCategoryFilter">
+              <option value="all">All categories</option>
+              <option value="cleansing">Cleansing</option>
+              <option value="targeted">Targeted skincare</option>
+              <option value="exfoliation">Exfoliation</option>
+              <option value="moisture">Moisture &amp; body care</option>
+            </select>
+          </div>
+          <div class="cz-shop-filter">
+            <label for="pageSortProducts">Sort products</label>
+            <select id="pageSortProducts">
+              <option value="featured">Featured</option>
+              <option value="name-az">Name: A to Z</option>
+              <option value="name-za">Name: Z to A</option>
+            </select>
+          </div>
+          <button type="button" id="pageClearFilters" class="cz-clear-filters">Clear filters</button>
+        </div>
+
+        <div class="cz-shop-results-bar">
+          <p id="pageShopCount" aria-live="polite"></p>
+          <span class="cz-shop-results-note">Prices and availability are confirmed during enquiry.</span>
+        </div>
+
+        <div class="cz-category-shortcuts" role="group" aria-label="Filter products by category">
+          <button type="button" data-page-category="all" class="is-active" aria-pressed="true">All products</button>
+          <button type="button" data-page-category="cleansing" aria-pressed="false">Cleansing</button>
+          <button type="button" data-page-category="targeted" aria-pressed="false">Targeted skincare</button>
+          <button type="button" data-page-category="exfoliation" aria-pressed="false">Exfoliation</button>
+          <button type="button" data-page-category="moisture" aria-pressed="false">Moisture &amp; body care</button>
+        </div>
+
+        <p class="page-status" id="pageShopStatus" role="status" aria-live="polite"></p>
+        <div class="product-grid" id="pageProductGrid"></div>
+        <div class="cz-shop-empty" id="pageShopEmpty" hidden>
+          <div class="cz-empty-icon" aria-hidden="true">⌕</div>
+          <h3>No products found</h3>
+          <p>Try another search term or remove some filters.</p>
+          <button type="button" class="button button-outline" id="pageShopReset">View all products</button>
+        </div>
+        <p class="catalogue-note">Some catalogue details require confirmation. Refer to individual product information and contact C'zars to confirm final details before purchase.</p>
+      </div>
+    </section>
+
+    <section class="cz-shop-support">
+      <div class="page-shell cz-shop-support-inner">
+        <div>
+          <p class="eyebrow">NEED ASSISTANCE?</p>
+          <h2>Not sure which product to choose?</h2>
+          <p>Contact C'zars Cosmetics for product information and assistance with enquiries.</p>
+        </div>
+        <a
+          class="button button-dark"
+          href="https://wa.me/447577967600?text=Hello%20C%27zars%20Cosmetics%2C%20I%20need%20help%20choosing%20a%20product."
+          target="_blank"
+          rel="noopener noreferrer"
+        >Chat with us <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <div id="czFooterMount"></div>
+</body>
+</html>
