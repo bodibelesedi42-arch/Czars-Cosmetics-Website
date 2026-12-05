@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 650 150" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics liquid dispenser horizontal logo</title>
+  <desc id="description">A fine champagne-gold dispenser emblem with pump and slashed droplet beside the C'zars Cosmetics wordmark.</desc>
+  <g transform="translate(9 5) scale(.57)">
+    <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M95 44h49c4 0 7 3 7 7v5H88v-5c0-4 3-7 7-7Z" fill="#E8DED0" stroke-width="2.5"/>
+      <path d="M116 56v17" stroke-width="4"/>
+      <path d="M116 53h29c13 0 21 8 21 19v4c0 8 6 14 14 14h10" stroke-width="4"/>
+      <path d="M185 90c0-10 9-18 17-28 8 10 17 18 17 28a17 17 0 0 1-34 0Z" fill="#C6A16B" fill-opacity=".1" stroke-width="2.5"/>
+      <path d="m191 95 18-21" stroke="#956B52" stroke-width="3"/>
+      <path d="M108 74h18v19h-18z" fill="#E8DED0" stroke-width="2"/>
+      <path d="M99 91h36c5 0 8 4 8 8v11H91V99c0-4 3-8 8-8Z" fill="#E8DED0" stroke-width="2"/>
+      <path d="M87 109h60v9H87z" fill="#C6A16B" fill-opacity=".18" stroke-width="1.5"/>
+      <path d="M88 118h58v15c0 11 8 21 18 30 9 9 14 20 14 33v24c0 10-8 18-18 18H74c-10 0-18-8-18-18v-24c0-13 5-24 15-33 10-9 17-19 17-30v-15Z" stroke-width="3"/>
+      <path d="M63 151c23 7 84 7 108 0M73 204h64" stroke-width="1.5"/>
+    </g>
+  </g>
+  <path d="M160 24v102" stroke="#E8DED0" stroke-width="1.5"/>
+  <text x="190" y="79" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="55">C'zars</text>
+  <text x="194" y="112" fill="#956B52" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="6.2">COSMETICS</text>
+</svg>

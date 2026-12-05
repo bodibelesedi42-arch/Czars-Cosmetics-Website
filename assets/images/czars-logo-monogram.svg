@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 180" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics CC botanical monogram</title>
+  <desc id="description">Interwoven champagne-gold letter Cs with a subtle botanical leaf.</desc>
+  <circle cx="90" cy="90" r="79" fill="#F8F5EF" stroke="#E8DED0" stroke-width="1.5"/>
+  <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M87 52C75 36 55 34 41 45 26 56 24 79 34 96c11 18 34 22 51 10" stroke-width="4"/>
+    <path d="M93 52c12-16 32-18 46-7 15 11 17 34 7 51-11 18-34 22-51 10" stroke-width="4"/>
+    <path d="M88 51c-1-20 7-34 21-45" stroke-width="1.8"/>
+    <path d="M109 7c16-2 26 5 30 19-16 3-27-4-30-19Z" fill="#C6A16B" stroke-width="1.2"/>
+    <path d="M110 8c7 7 14 12 22 17" stroke="#F8F5EF" stroke-width="1.2"/>
+    <path d="M76 119h28" stroke-width="1.2"/>
+  </g>
+</svg>

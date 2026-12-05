@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 -8 620 128" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics horizontal logo</title>
+  <desc id="description">A refined gold botanical CC monogram beside the C'zars Cosmetics wordmark.</desc>
+  <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M64 28C54 15 37 13 25 22 12 31 9 51 18 65c9 14 27 18 41 8" stroke-width="3.5"/>
+    <path d="M65 28c10-13 27-15 39-6 13 9 16 29 7 43-9 14-27 18-41 8" stroke-width="3.5"/>
+    <path d="M63 30c0-15 6-25 16-33" stroke-width="1.6"/>
+    <path d="M79-2c12-1 20 4 24 15-12 2-20-3-24-15Z" fill="#C6A16B" stroke-width="1"/>
+    <path d="M80-1l15 13" stroke="#F8F5EF" stroke-width="1"/>
+  </g>
+  <path d="M133 20v79" stroke="#E8DED0" stroke-width="1.5"/>
+  <text x="160" y="63" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="51" font-weight="400" letter-spacing=".3">C'zars</text>
+  <text x="163" y="91" fill="#C6A16B" font-family="'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="6.1">COSMETICS</text>
+</svg>

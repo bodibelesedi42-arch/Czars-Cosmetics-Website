@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 580" role="img" aria-labelledby="title description">
+  <title id="title">C'zars Cosmetics luxury dispenser logo</title>
+  <desc id="description">A champagne-gold liquid soap dispenser with a press-down pump, curved nozzle and signature slashed droplet above the C'zars Cosmetics wordmark.</desc>
+  <rect width="720" height="580" fill="#F8F5EF"/>
+  <g fill="none" stroke="#C6A16B" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Pump button and stem -->
+    <path d="M337 79h85c5 0 9 4 9 9v8h-94v-8c0-5 4-9 9-9Z" fill="#E8DED0" stroke-width="3"/>
+    <path d="M370 96v28" stroke-width="6"/>
+    <!-- Curved pump nozzle -->
+    <path d="M370 92h49c16 0 28 10 28 25v8c0 11 8 19 18 19h12" stroke-width="6"/>
+    <path d="M469 144c0-13 12-24 23-38 11 14 23 25 23 38a23 23 0 0 1-46 0Z" fill="#C6A16B" fill-opacity=".09" stroke-width="3"/>
+    <path d="m477 151 24-29" stroke="#956B52" stroke-width="4"/>
+    <!-- Neck and bottle collar -->
+    <path d="M354 124h32v29h-32z" fill="#E8DED0" stroke-width="3"/>
+    <path d="M337 150h66c6 0 11 5 11 11v17h-88v-17c0-6 5-11 11-11Z" fill="#E8DED0" stroke-width="3"/>
+    <path d="M326 177h88v13h-88z" fill="#C6A16B" fill-opacity=".18" stroke-width="2"/>
+    <!-- Elegant bottle silhouette -->
+    <path d="M327 190h86v25c0 16 11 31 25 42 13 13 21 29 21 48v99c0 22-18 40-40 40h-98c-22 0-40-18-40-40v-99c0-19 8-35 22-48 14-13 24-27 24-42v-25Z" stroke-width="4"/>
+    <path d="M287 240c41 13 125 13 166 0" stroke-width="1.8"/>
+    <path d="M299 369h142" stroke-width="1.8"/>
+    <path d="M304 265v104" stroke="#E8DED0" stroke-width="3"/>
+    <path d="M360 407v17" stroke-width="2"/>
+  </g>
+  <text x="360" y="488" text-anchor="middle" fill="#302A23" font-family="Bodoni 72, Didot, 'Times New Roman', Georgia, serif" font-size="78" font-weight="400" letter-spacing=".6">C'zars</text>
+  <text x="360" y="530" text-anchor="middle" fill="#956B52" font-family="'Helvetica Neue', Arial, sans-serif" font-size="17" font-weight="600" letter-spacing="9">COSMETICS</text>
+  <path d="M308 551h104" stroke="#E8DED0" stroke-width="1"/>
+</svg>
