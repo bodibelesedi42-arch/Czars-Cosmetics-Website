@@ -61,7 +61,7 @@ h2 { margin-bottom: 24px; font-size: clamp(40px, 5vw, 66px); }
 
 .hero { min-height: min(720px, calc(100svh - 117px)); position: relative; display: flex; align-items: center; overflow: hidden; background: #817a6b; color: white; }
 .hero-image, .hero-shade { position: absolute; inset: 0; }
-.hero-image { background: url('../assets/images/hero-spa.jpg') center 54% / cover no-repeat; transform: scale(1.015); }
+.hero-image { background: url('assets/images/hero-spa.jpg') center 54% / cover no-repeat; transform: scale(1.015); }
 .hero-shade { background: linear-gradient(90deg, rgba(26, 31, 26, .57) 0%, rgba(30, 34, 29, .29) 43%, rgba(28, 31, 26, .02) 100%), linear-gradient(0deg, rgba(25, 27, 24, .17), transparent 25%); }
 .hero-content { position: relative; z-index: 1; padding-top: 30px; padding-bottom: 75px; }
 .hero h1 { max-width: 720px; margin-bottom: 27px; font-size: clamp(57px, 8vw, 105px); line-height: .98; }
