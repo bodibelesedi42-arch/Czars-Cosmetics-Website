@@ -66,7 +66,7 @@
       <header class="cz-universal-header" id="top">
         <div class="cz-universal-header-inner">
           <a href="index.html" class="cz-universal-brand" aria-label="C'zars Cosmetics home">
-            <img class="cz-universal-logo" src="assets/images/czars-logo-v4-horizontal.svg" alt="C'zars Cosmetics">
+            <img class="cz-universal-logo" src="assets/images/czars-logo-stones.svg" alt="CZARS COSMETICS">
           </a>
           <nav class="cz-universal-nav" id="czUniversalNav" aria-label="Main navigation">
             ${links}
@@ -178,7 +178,7 @@
         <div class="cz-footer-main">
           <div class="cz-footer-brand-column">
             <a href="index.html" class="cz-footer-brand" aria-label="C'zars Cosmetics home">
-              <img class="cz-footer-logo" src="assets/images/czars-logo-v4-horizontal.svg" alt="C'zars Cosmetics">
+              <img class="cz-footer-logo" src="assets/images/czars-logo-stones.svg" alt="CZARS COSMETICS">
             </a>
             <p class="cz-footer-description">
               Explore the C'zars Cosmetics collection of everyday skincare and personal-care products.

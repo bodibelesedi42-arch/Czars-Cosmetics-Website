@@ -72,7 +72,9 @@ Czars-Cosmetics-Website/
         |-- czars-logo-v4-horizontal.svg
         |-- czars-logo-v4-emblem.svg
         |-- czars-logo-v4-gold-dark.svg
-        `-- czars-logo-v4-espresso-ivory.svg
+        |-- czars-logo-v4-espresso-ivory.svg
+        |-- czars-logo-stones.svg
+        `-- favicon-stones.svg
 
 BRAND IDENTITY ASSETS
 ---------------------
@@ -82,7 +84,8 @@ and the monogram for compact icons. The dark and light files are alternate
 background treatments. The identity board presents all logo variations.
 The v2 files are an alternate botanical-seal direction. The v3 files feature
 an integrated skincare jar and waterdrop emblem. The website header, footer,
-and structured-data logo use the v4 dispenser direction.
+and structured-data logo use the stones direction, with a matching square
+favicon for browser tabs.
 The v4 assets include gold-on-espresso and espresso-on-ivory variants, a
 standalone emblem, and a packaging presentation board.
 

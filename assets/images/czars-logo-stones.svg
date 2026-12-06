@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="1200" viewBox="0 0 1200 1200" role="img" aria-labelledby="title description">
+  <title id="title">CZARS COSMETICS — Stones logo</title>
+  <desc id="description">A balanced stack of natural stones in forest green, champagne gold, and ivory above the CZARS COSMETICS wordmark.</desc>
+  <rect width="1200" height="1200" fill="#F8F5EF"/>
+  <g stroke-linejoin="round">
+    <path d="M338 679c12-48 61-86 129-97l250 0c70 11 121 51 142 97-47 34-124 55-261 55-132 0-213-18-260-55z" fill="#23483B"/>
+    <path d="M417 557c18-57 71-99 147-106 76-7 151 23 182 74-10 53-75 93-166 98-78 4-142-20-163-66z" fill="#E8DED0" stroke="#C6A16B" stroke-width="9"/>
+    <path d="M490 433c20-54 70-89 126-91 63-2 111 34 127 85-22 47-69 73-130 73-55 0-102-23-123-67z" fill="#23483B" stroke="#23483B" stroke-width="4"/>
+    <path d="M558 331c9-45 44-74 83-74 40 0 73 29 81 74-19 35-49 53-83 53-34 0-63-18-81-53z" fill="#F8F5EF" stroke="#C6A16B" stroke-width="9"/>
+    <path d="M420 629c78 29 256 38 397 3" fill="none" stroke="#C6A16B" stroke-width="5" stroke-linecap="round" opacity=".9"/>
+    <path d="M470 520c53 22 130 29 209 13" fill="none" stroke="#C6A16B" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  </g>
+  <text x="600" y="890" text-anchor="middle" fill="#23483B" font-family="Georgia, 'Times New Roman', serif" font-size="108" letter-spacing="14">CZARS</text>
+  <line x1="380" y1="936" x2="500" y2="936" stroke="#C6A16B" stroke-width="3"/>
+  <line x1="700" y1="936" x2="820" y2="936" stroke="#C6A16B" stroke-width="3"/>
+  <text x="600" y="950" text-anchor="middle" fill="#C6A16B" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="13">COSMETICS</text>
+</svg>

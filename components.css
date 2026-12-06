@@ -51,16 +51,15 @@ body.cz-menu-open {
 
 .cz-universal-logo {
   display: block;
-  width: 205px;
+  width: 104px;
   height: auto;
 }
 
 .cz-footer-logo {
   display: block;
-  width: 205px;
+  width: 132px;
   height: auto;
-  padding: 8px;
-  background: #f8f5ef;
+  background: transparent;
 }
 
 .cz-universal-brand-symbol,
@@ -446,7 +445,7 @@ body.cz-menu-open {
   }
 
   .cz-universal-logo {
-    width: 172px;
+    width: 82px;
   }
 
   .cz-universal-brand-text strong {
