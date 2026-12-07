@@ -134,6 +134,7 @@ FUNCTIONALITY INCLUDED
 - Copyable enquiry details and a WhatsApp order-enquiry form with delivery preferences.
 - Contact page validation, a honeypot field and a reviewable WhatsApp enquiry draft.
 - Homepage contact form that prepares an email draft locally.
+- Homepage cookie-preference panel; choices are saved in browser storage, with no analytics or marketing services currently connected.
 - Customer review section with an honest empty state; publish only genuine
   reviews with permission.
 - Starter privacy notice at privacy.html.
